@@ -1,0 +1,57 @@
+read
+istore 0
+read
+istore 1
+read
+istore 2
+
+iload 0
+iload 1
+isub
+iflt L1
+iload 1
+istore 3
+goto L2
+L1:
+iload 0
+istore 3
+L2:
+iload 3
+iload 2
+isub
+iflt L3
+iload 2
+istore 3
+goto L4
+L3:
+iload 3
+istore 3
+L4:
+
+iload 0
+iload 1
+isub
+ifgt L5
+iload 1
+istore 4
+goto L6
+L5:
+iload 0
+istore 4
+L6:
+iload 4
+iload 2
+isub
+ifgt L7
+iload 2
+istore 4
+goto L8
+L7:
+iload 4
+istore 4
+L8:
+
+iload 3
+print
+iload 4
+print
